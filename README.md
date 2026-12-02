@@ -81,8 +81,8 @@ Everything runs on **your own machine**. The AI models, the database and your pr
    실행해 설치를 진행합니다. 설치 중에 첫 관리자 계정을 만듭니다. 설치 파일은 "유월드" 이름으로 서명되어 있습니다.
 3. Open **UWorld Code** from the Start menu and sign in. Then pick your AI models and start a new chat.
    시작 메뉴에서 **UWorld Code**를 열어 로그인한 뒤, AI 모델을 고르고 새 채팅을 시작합니다.
-4. *(Optional)* Verify the file with `SHA256SUMS.txt` from the same release:
-   *(선택)* 같은 릴리스의 `SHA256SUMS.txt` 로 파일이 변조되지 않았는지 확인할 수 있습니다.
+4. *(Optional)* Check that the file is intact: the result of this command should match the **sha256** shown next to the file on the release page.
+   *(선택)* 아래 명령 결과가 릴리스 페이지에서 그 파일 옆에 표시된 **sha256** 값과 같으면 정상 파일입니다.
    ```powershell
    Get-FileHash .\UWorldCode-<version>-windows-x64-setup.exe -Algorithm SHA256
    ```
